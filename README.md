@@ -6,7 +6,7 @@ This repository collects **Verified Prompt Cases** across the Kling family: stan
 
 Browse visual examples here, then open each Case page for the complete, unchanged Original Prompt.
 
-**[Explore Kling 4.0 fashion prompts on KOOZEE →](https://koozee.ai/app/prompt/kling)**
+**[Kling 4.0 Fashion Prompt Library](https://koozee.ai/prompts/kling-4-0)**
 
 ## 📚 Table of Contents
 
@@ -550,14 +550,19 @@ Browse Kling 4.0 fashion prompts for runway films, AI clothing commercials, fash
 
 Discover a fashion prompt → review the result → open the complete prompt → create with KOOZEE.
 
-**[Create with Kling 4.0 in KOOZEE →](https://koozee.ai/app/prompt/kling)**
+- [Kling 4.0 AI Video Generator](https://koozee.ai/tools/kling-4)
+- [Explore KOOZEE](https://koozee.ai/)
+- [Start Creating](https://koozee.ai/app)
 
 ## 🔗 More Prompt Libraries
 
+- [Nano Banana 3 Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-3-fashion-prompts)
 - [Nano Banana Pro Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-pro-fashion-prompts)
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
 - [GPT Image 2 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-fashion-prompts)
 - [Seedance 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-5-fashion-prompts)
+- [GPT Image 2.6 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-6-fashion-prompts)
+- [Seedance 2.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-0-fashion-prompts)
 
 ## 📚 Source & Attribution
 
